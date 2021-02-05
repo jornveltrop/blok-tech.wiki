@@ -29,4 +29,7 @@ Gekozen job story: **1. _Wanneer ik_ de app voor het eerst gebruik, _wil ik_ inf
 * Ras honden invullen
 * Leeftijd honden invullen
 
-### Requirements List
+### Wireframe
+
+
+<img src="images/Wireframe-1.jpeg" width="375px" alt="Screenshot van de homepage van Tesla">
