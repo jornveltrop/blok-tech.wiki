@@ -24,7 +24,7 @@ Gekozen job story: **Jobstory**
 * Woonplaats invullen
 * Leeftijd invullen
 * _Hond(en)_
-> ~ Foto's honden uploaden
-> ~ Naam honden invullen
-> ~ Ras honden invullen
-> ~ Leeftijd honden invullen
+> ~ Foto's honden uploaden <br>
+> ~ Naam honden invullen <br>
+> ~ Ras honden invullen <br>
+> ~ Leeftijd honden invullen <br>
