@@ -7,15 +7,15 @@ Hondenmaatje is een app voor baasjes van een hond die nieuwe mensen willen ontmo
 ###  Job stories
 1. _Wanneer ik_ de app voor het eerst gebruik, _wil ik_ info over mijzelf opslaan in de app, _zodat_ andere een goed beeld hebben van wie ik ben en wat ik leuk vind.
 
-2. _Wanneer ik_ opzoek ben naar een **hondenmaatje**, wil ik gepersonaliseerd resultaten, zodat ik eerder een match heb gevonden.
+2. _Wanneer ik_ opzoek ben naar een **hondenmaatje**, _wil ik_ gepersonaliseerd resultaten, _zodat_ ik eerder een match heb gevonden.
 
-3. Wanneer ik de resultaten zie, wil ik uiteindelijk mensen kiezen, zodat ik een afspraakje kan maken.
+3. _Wanneer ik_ de resultaten zie, _wil ik_ uiteindelijk mensen kiezen, _zodat_ ik een afspraakje kan maken.
 
-4. Wanneer ik iemand gekozen heb, wil ik diegene kunnen contacteren, zodat ik diegene beter kan leren kennen. 
+4. _Wanneer ik_ iemand gekozen heb, _wil ik_ diegene kunnen contacteren, _zodat_ ik diegene beter kan leren kennen. 
 
-5. Afspraak maken
+5. _Wanneer ik_ iemand beter heb leren kennen, _wil ik_ een afspraak kunnen inplannen, _zodat_ ik kan afspreken.
 
-Gekozen job story: **Jobstory**
+Gekozen job story: **1. _Wanneer ik_ de app voor het eerst gebruik, _wil ik_ info over mijzelf opslaan in de app, _zodat_ andere een goed beeld hebben van wie ik ben en wat ik leuk vind.**
 
 ### Requirements List
 **Profiel maken**
