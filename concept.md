@@ -10,4 +10,3 @@ Hondenmaatje is een app voor baasjes van een hond die nieuwe mensen willen ontmo
 
 ### Wireframe
 
-[Wireframe 1](https://github.com/jornveltrop/blok-tech/blob/main/images/Wireframe-1.jpeg)
