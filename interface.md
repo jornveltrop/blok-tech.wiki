@@ -1,3 +1,3 @@
 # Interface
 Test 123
-<img src="images/Wireframe.jpeg" height="600" alt="Wireframe van matching app">
+<img src="images/wireframe.jpeg" height="600" alt="Wireframe van matching app">
