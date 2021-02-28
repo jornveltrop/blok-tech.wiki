@@ -1,5 +1,3 @@
-# Job Stories
-
 1. _Wanneer ik_ de app voor het eerst gebruik, _wil ik_ info over mijzelf opslaan in de app, _zodat_ andere een goed beeld hebben van wie ik ben en wat ik leuk vind.
 
 2. _Wanneer ik_ opzoek ben naar een **hondenmaatje**, _wil ik_ gepersonaliseerd resultaten, _zodat_ ik eerder een match heb gevonden.

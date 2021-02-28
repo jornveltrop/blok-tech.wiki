@@ -1,31 +1,31 @@
 ## Concept
-* [Ideas & Concept](https://github.com/jornveltrop/blok-tech/wiki/concept)
-* [Job Stories](https://github.com/jornveltrop/blok-tech/wiki/story)
-* [Requirements](https://github.com/jornveltrop/blok-tech/wiki/requirements)
-* [Interface](https://github.com/jornveltrop/blok-tech/wiki/interface)
-* [Design & Styling](https://github.com/jornveltrop/blok-tech/wiki/design)
+* [Concept](https://github.com/jornveltrop/blok-tech/wiki/Concept)
+* [Job Stories](https://github.com/jornveltrop/blok-tech/wiki/Job_Stories)
+* [Requirements](https://github.com/jornveltrop/blok-tech/wiki/Requirements_List)
+* [Interface](https://github.com/jornveltrop/blok-tech/wiki/Interface)
+* [Design](https://github.com/jornveltrop/blok-tech/wiki/Design)
+* [Codeplan](https://github.com/jornveltrop/blok-tech/wiki/Codeplan)
 
 ## Configuration
 * [Documentation](https://github.com/jornveltrop/blok-tech/wiki/Documentation)
 * [Version Control](https://github.com/jornveltrop/blok-tech/wiki/Version_Control)
-* [Text Editor](https://github.com/jornveltrop/blok-tech/wiki/editor)
-* [Command Line](https://github.com/jornveltrop/blok-tech/wiki/cli)
-* [Coding standards](https://github.com/jornveltrop/blok-tech/wiki/standards)
-* [Linters](https://github.com/jornveltrop/blok-tech/wiki/linters)
-* [Deployment](https://github.com/jornveltrop/blok-tech/wiki/deployment)
+* [Command Line](https://github.com/jornveltrop/blok-tech/wiki/Command_Line)
+* [Text Editor](https://github.com/jornveltrop/blok-tech/wiki/Text_Editor)
+* [Linters](https://github.com/jornveltrop/blok-tech/wiki/Linters)
+* [Coding standards](https://github.com/jornveltrop/blok-tech/wiki/Coding_standards)
+* [Deployment](https://github.com/jornveltrop/blok-tech/wiki/Deployment)
 
 ## Server-side
-* [Templating engine](https://github.com/jornveltrop/blok-tech/wiki/templating)
-* [Database structure](https://github.com/jornveltrop/blok-tech/wiki/database)
+* [Templating engine](https://github.com/jornveltrop/blok-tech/wiki/Templating_engine)
+* [Database structure](https://github.com/jornveltrop/blok-tech/wiki/Database_structure)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/jornveltrop/blok-tech/wiki/javascript)
-* [Component](https://github.com/jornveltrop/blok-tech/wiki/component)
+* [JavaScript concepts](https://github.com/jornveltrop/blok-tech/wiki/JavaScript_concepts)
+* [Component](https://github.com/jornveltrop/blok-tech/wiki/Component)
 
 ## Theorie
 
 
 ## Meta 
-* [Feedback](https://github.com/jornveltrop/blok-tech/wiki/feedback)
-* [Progress](https://github.com/jornveltrop/blok-tech/wiki/progress)
-* [Resources](https://github.com/jornveltrop/blok-tech/wiki/resources)
+* [Feedback](https://github.com/jornveltrop/blok-tech/wiki/Feedback)
+* [Progress](https://github.com/jornveltrop/blok-tech/wiki/Progress)

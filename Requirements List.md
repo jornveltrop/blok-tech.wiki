@@ -1,5 +1,3 @@
-# Requirements List
-
 **Feature: _Profiel maken_**
 * Foto uploaden 
 * Naam invullen
