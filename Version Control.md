@@ -1,5 +1,3 @@
-#  
-
 ## Git
 
 Het tussentijds opslaan van je werk is handig. Designers en codeurs proberen namelijk constant dingen uit. Soms kan dat nog wel eens fout gaan en dan is het fijn om een back-up te hebben.
