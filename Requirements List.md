@@ -1,5 +1,6 @@
 **Feature: _Profiel maken_**
-* Foto uploaden 
+
+* Foto uploaden
 * Naam invullen
 * Woonplaats invullen
 * Leeftijd invullen

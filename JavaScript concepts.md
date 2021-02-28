@@ -1,1 +1,1 @@
-# Templating
+# Javascript concepts
