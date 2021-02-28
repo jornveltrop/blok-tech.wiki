@@ -1,5 +1,3 @@
-# Version Control
-
 ## Git
 Het tussentijds opslaan van je werk is handig. Designers en codeurs proberen namelijk constant dingen uit. Soms kan dat nog wel eens fout gaan en dan is het fijn om een back-up te hebben. <br>
 [**Git**](https://git-scm.com/) regelt dit door version control. Met Git maak je makkelijk een snapshot van je huidige werk, om later (als dat nodig is) een vorige versie terug te kunnen halen.

@@ -6,6 +6,7 @@
 * [Design & Styling](https://github.com/jornveltrop/blok-tech/wiki/design)
 
 ## Configuration
+* [Documentation](https://github.com/jornveltrop/blok-tech/wiki/Documentation)
 * [Version Control](https://github.com/jornveltrop/blok-tech/wiki/Version_Control)
 * [Text Editor](https://github.com/jornveltrop/blok-tech/wiki/editor)
 * [Command Line](https://github.com/jornveltrop/blok-tech/wiki/cli)
