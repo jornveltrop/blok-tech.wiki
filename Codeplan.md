@@ -10,4 +10,4 @@
 
 ### Codeplan Javascript:
 Als je op de ster drukt wordt deze gevuld:
-<img src="images/codeplan-js.png" height="600" alt="Foto van codeplan JavaScript">
+<img src="images/codeplan-js.png" height="300" alt="Foto van codeplan JavaScript">
