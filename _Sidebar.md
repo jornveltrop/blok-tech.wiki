@@ -3,27 +3,27 @@
 * [Job Stories](https://github.com/jornveltrop/blok-tech/wiki/story)
 * [Requirements](https://github.com/jornveltrop/blok-tech/wiki/requirements)
 * [Interface](https://github.com/jornveltrop/blok-tech/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Design & Styling](https://github.com/jornveltrop/blok-tech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/jornveltrop/blok-tech/wiki/git)
+* [Text Editor](https://github.com/jornveltrop/blok-tech/wiki/editor)
+* [Command Line](https://github.com/jornveltrop/blok-tech/wiki/cli)
+* [Coding standards](https://github.com/jornveltrop/blok-tech/wiki/standards)
+* [Linters](https://github.com/jornveltrop/blok-tech/wiki/linters)
+* [Deployment](https://github.com/jornveltrop/blok-tech/wiki/deployment)
 
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/jornveltrop/blok-tech/wiki/templating)
+* [Database structure](https://github.com/jornveltrop/blok-tech/wiki/database)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/jornveltrop/blok-tech/wiki/javascript)
+* [Component](https://github.com/jornveltrop/blok-tech/wiki/component)
 
 ## Theorie
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/jornveltrop/blok-tech/wiki/feedback)
+* [Progress](https://github.com/jornveltrop/blok-tech/wiki/progress)
+* [Resources](https://github.com/jornveltrop/blok-tech/wiki/resources)
