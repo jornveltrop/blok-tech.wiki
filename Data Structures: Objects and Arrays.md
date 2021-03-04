@@ -19,6 +19,8 @@ console.log(reeks[2]);
 // haalt waarde 4 op
 ```
 
+> Haverbeke, M. (2018). Eloquent JavaScript: Data Structures: Objects and Arrays. Eloquent JavaScript. https://eloquentjavascript.net/04_data.html
+
 ## Properties
 
 In JavaScript kun je niet alleen data kwijt. Je kunt ook _properties_ van deze data binnenhalen.
@@ -33,6 +35,8 @@ console.log(naam.length);
 Dit doe je door een punt **.** of blok haken **[ ]** achter de waarde te zetten. 
 
 Het verschil tussen deze twee is dat blok haken een string is met een eigen gekozen naam. En bij de punt staat de property name vast en kan het geen getal zijn.
+
+> Haverbeke, M. (2018). Eloquent JavaScript: Data Structures: Objects and Arrays. Eloquent JavaScript. https://eloquentjavascript.net/04_data.html
 
 ## Methods
 
@@ -51,6 +55,8 @@ console.log(naam.toUpperCase);
 Een _stack_ houdt in dat er sprake is van een data structuur waarbij er waardes in en uit gehaald kunnen worden in tegengestelde richting. FIFO
 
 A stack, in programming, is a data structure that allows you to push values into it and pop them out again in the opposite order so that the thing that was added last is removed first.
+
+> Haverbeke, M. (2018). Eloquent JavaScript: Data Structures: Objects and Arrays. Eloquent JavaScript. https://eloquentjavascript.net/04_data.html
 
 ## Objects
 
@@ -74,11 +80,15 @@ Al deze waardes in die properties kun je ook weer ophalen door:
 console.log(objectNaam.propertieNaam
 ```
 
+> Haverbeke, M. (2018). Eloquent JavaScript: Data Structures: Objects and Arrays. Eloquent JavaScript. https://eloquentjavascript.net/04_data.html
+
 ## Mutability
 
 Waarde in een object van zowel getallen, strings & booleans kunnen niet worden aangeapst via JavaScript.
 
-**let** wordt gebruikt bij een waarde die veranderd 
-**const** wordt gebruikt voor een waarde die hetzelfde blijft.
+- **let** wordt gebruikt bij een waarde die veranderd 
+- **const** wordt gebruikt voor een waarde die hetzelfde blijft.
 
 Objecten zijn dus een soort const. Je kunt er niet zomaar iets in aanpassen.
+
+> Haverbeke, M. (2018). Eloquent JavaScript: Data Structures: Objects and Arrays. Eloquent JavaScript. https://eloquentjavascript.net/04_data.html
