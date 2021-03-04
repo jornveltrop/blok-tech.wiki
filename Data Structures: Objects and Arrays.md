@@ -1,44 +1,84 @@
+## Data sets
 
-Om een dynamische website te maken maak je gebruik van een templating engine. Deze gebruikt input & output van de database om een pagina te maken.
+Om een groep of reeks data te bewaren in JavaScript gebruik je een _array_.
 
-Er zijn veel verschillende templating engines, daarom heb ik onderzoek gedaan om tot een keuze te komen.
+Deze wordt geschreven als een lijst en bestaat altijd uit twee blok haken en komma's om de waardes onderling te scheiden.
 
-## [Handlebars](https://github.com/express-handlebars/express-handlebars)
+Een voorbeeld:
 
-- Makkelijk te leren
-- Clean te integreren in HTML, waardoor goed te begrijpen
-- Werkt sneller dan Moustache
+```
+let reeks = [7, 8, 4, 2]
+```
 
-## [Mustache](https://www.npmjs.com/package/mustache)
+Je kunt deze waardes terughalen via hun _index_. De eerste waarden uit een array begint bij index 0, de tweede waarde wordt daarom index 1. Dit heet zero-based counting.
 
-- Moeilijkere & tragere versie van Handlebars
+Voorbeeld: 
+```
+let reeks = [7, 8, 4, 2]
+console.log(reeks[2]);
+// haalt waarde 4 op
+```
 
-## [Pug](https://www.npmjs.com/package/pug)
+## Properties
 
-- Veel witruimte, niet fijn
-- Lijkt niet op HTML, waardoor het minder overzichtelijker is
-- Moeilijker te begrijpen.
+In JavaScript kun je niet alleen data kwijt. Je kunt ook _properties_ van deze data binnenhalen.
 
-## [Dust.js](https://www.dustjs.com/)
+Voorbeeld: 
+```
+let reeks = [7, 8, 4, 2, 6, 6, 9]
+console.log(naam.length);
+// haalt hoeveelheid van reeks op: 7 waardes
+```
 
-- Moelijker te leren dan Handlebars
+Dit doe je door een punt **.** of blok haken **[ ]** achter de waarde te zetten. 
 
-## [EJS](https://ejs.co/)
+Het verschil tussen deze twee is dat blok haken een string is met een eigen gekozen naam. En bij de punt staat de property name vast en kan het geen getal zijn.
 
-- Makkelijk te gebruiken
-- Lijkt veel op PHP
-- Minder populair > wellicht nadeel als ik opzoek ben naar een oplossing voor iets in EJS
+## Methods
 
-## Mijn keuze
+Je hebt ook properties die een functie bevatten. Dit worden _Methods_ genoemd.
 
-Ik heb uiteindelijk gekozen voor [Handlebars](https://github.com/express-handlebars/express-handlebars). Aangezien deze makkelijk te leren is en overzichtelijk te intergreren is in HTML.
+Voorbeeld:
+```
+let naam = "Jorn";
+console.log(naam.toUpperCase);
+// → JORN
+```
 
-### Bronnen
+1.  **.push** = waarde toevoegen in array
+2.  **.pop** = laatste waarde binnenhalen en verwijderen uit array 
 
-<https://stackoverflow.com/questions/10555820/what-are-the-differences-between-mustache-js-and-handlebars-js>
+Een _stack_ houdt in dat er sprake is van een data structuur waarbij er waardes in en uit gehaald kunnen worden in tegengestelde richting. FIFO
 
-<https://strongloop.com/strongblog/compare-javascript-templates-jade-mustache-dust/>
+A stack, in programming, is a data structure that allows you to push values into it and pop them out again in the opposite order so that the thing that was added last is removed first.
 
-<https://github.com/expressjs/express/wiki#template-engines>
+## Objects
 
-<https://expressjs.com/en/guide/using-template-engines.html>
+Een object wordt gebruikt om data te groeperen via meerdere properties met een eigen naam. Zo kun je meer data overzichtelijk kwijt, door er een eigen gekozen label aan t hangen: de property.
+
+Voorbeeld:
+```
+let account = {
+    naam: "Jorn",
+    leeftijd: 19,
+    hobbies: [Coderen, Ontwerpen, filmen]
+};
+```
+
+Je ziet dat er in een object dan weer een array kan staan. 
+
+Om te kijken welke "labels" (properties dus officieel) er allemaal in een object zitten kun je Object.keysfunctie aanroepen.
+
+Al deze waardes in die properties kun je ook weer ophalen door:
+```
+console.log(objectNaam.propertieNaam
+```
+
+## Mutability
+
+Waarde in een object van zowel getallen, strings & booleans kunnen niet worden aangeapst via JavaScript.
+
+**let** wordt gebruikt bij een waarde die veranderd 
+**const** wordt gebruikt voor een waarde die hetzelfde blijft.
+
+Objecten zijn dus een soort const. Je kunt er niet zomaar iets in aanpassen.
