@@ -32,7 +32,7 @@
 ### Eloquent JavaScript
 
 -   [Data Structures: Objects and Arrays](https://github.com/jornveltrop/blok-tech/wiki/Data_Structures%3A_Objects_and_Arrays)
--   [Component](https://github.com/jornveltrop/blok-tech/wiki/Component)
+-   [JavaScript and the Browser](https://github.com/jornveltrop/blok-tech/wiki/JavaScript_and_the_Browser)
 
 
 ###
