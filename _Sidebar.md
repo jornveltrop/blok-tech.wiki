@@ -29,6 +29,14 @@
 
 ## Theorie
 
+### Eloquent JavaScript
+
+-   [Data Structures: Objects and Arrays](https://github.com/jornveltrop/blok-tech/wiki/Data_Structures%3A_Objects_and_Arrays)
+-   [Component](https://github.com/jornveltrop/blok-tech/wiki/Component)
+
+
+###
+
 ## Meta
 
 -   [Feedback](https://github.com/jornveltrop/blok-tech/wiki/Feedback)
