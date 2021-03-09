@@ -47,4 +47,4 @@ Zodra ik een extra gecompliceerde functie maak zal dit wellicht wel een branch w
     ```
 
 <!-- Links -->
-[1]: https://github.com/jornveltrop/blok-tech/wiki/editor
+[1]: https://github.com/jornveltrop/blok-tech/wiki/Text_Editor
