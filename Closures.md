@@ -40,4 +40,8 @@ function outer() {
 outer();
 ```
 
+---
+
+### Resources
+
 >Closures - JavaScript | MDN. (2021, 19 februari). Developer Mozilla. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
