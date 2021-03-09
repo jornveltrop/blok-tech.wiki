@@ -13,18 +13,35 @@ De designs van **Hondenmaatje** ga ik nu omzetten in werkende code.
 
 ---
 ## Inspiratie
-<div style="display: flex; flex-wrap:wrap;">
-    <div style="display: flex; flex-direction:column; padding: 1em;">
-        <a href="https://dribbble.com/shots/10747153-Pet-Adoption-Application-Concept" style="display: inline-block;">Pet Adoption - Sahand Mirzaei</a>
+<div class="wrap">
+    <div class="container">
+        <a href="https://dribbble.com/shots/10747153-Pet-Adoption-Application-Concept" >Pet Adoption - Sahand Mirzaei</a>
         <img src="images/pet-adoption.png" width="400px" alt="Design van editen profiel">
     </div>
-    <div style="display: flex; flex-direction:column; padding: 1em;">
-        <a href="https://dribbble.com/shots/9794301-Pet-Adoption-App" style="display: inline-block;">Pet Adoption App - Purrweb</a>
+    <div class="container">
+        <a href="https://dribbble.com/shots/9794301-Pet-Adoption-App">Pet Adoption App - Purrweb</a>
         <img src="images/pet-adoption-purrweb.png" width="400px" alt="Design van editen profiel">
     </div>
-    <div style="display: flex; flex-direction:column; padding: 1em;">
-        <a href="https://dribbble.com/shots/4522764-Tags" style="display: inline-block;">Pet Tags - Max Steitle</a>
+    <div class="container">
+        <a href="https://dribbble.com/shots/4522764-Tags" >Pet Tags - Max Steitle</a>
         <img src="images/pet-tags.png" width="400px" alt="Design van editen profiel">
     </div>
 
 </div>
+
+<style>
+    .wrap {
+        display: flex; 
+        flex-wrap:wrap;
+    }
+
+    .container {
+        display: flex; 
+        flex-direction:column; 
+        padding: 1em;
+    }
+
+    .container > a {
+        display: inline-block;
+    }
+</style>
