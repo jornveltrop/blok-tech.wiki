@@ -7,24 +7,21 @@ De designs van **Hondenmaatje** ga ik nu omzetten in werkende code.
     <img src="images/design-profile.png" height="600" alt="Design van profiel">
 </div>
 <div style="display: inline-block;">
-    <h2>Design van editen profiel:</h2>
-    <img src="images/design-editProfile.png" height="600" alt="Design van editen profiel">
+    <h2>Design van aanmaken profiel:</h2>
+    <img src="images/design-editProfile.png" height="600" alt="Design van aanmaken profiel">
 </div>
 
 ---
-## Inspiratie
-<div class="wrap">
-    <div class="container">
-        <a href="https://dribbble.com/shots/10747153-Pet-Adoption-Application-Concept" >Pet Adoption - Sahand Mirzaei</a>
-        <img src="images/pet-adoption.png" width="400px" alt="Design van editen profiel">
-    </div>
-    <div class="container">
-        <a href="https://dribbble.com/shots/9794301-Pet-Adoption-App">Pet Adoption App - Purrweb</a>
-        <img src="images/pet-adoption-purrweb.png" width="400px" alt="Design van editen profiel">
-    </div>
-    <div class="container">
-        <a href="https://dribbble.com/shots/4522764-Tags" >Pet Tags - Max Steitle</a>
-        <img src="images/pet-tags.png" width="400px" alt="Design van editen profiel">
-    </div>
 
-</div>
+## Inspiratie
+
+### [Pet Adoption - Sahand Mirzaei](https://dribbble.com/shots/10747153-Pet-Adoption-Application-Concept)
+<img src="images/pet-adoption.png" width="400px" alt="Pet Adoption - Sahand Mirzaei">
+
+
+### [Pet Adoption App - Purrweb](https://dribbble.com/shots/9794301-Pet-Adoption-App)
+<img src="images/pet-adoption-purrweb.png" width="400px" alt="Pet Adoption App - Purrweb">
+
+
+### [Pet Tags - Max Steitle](https://dribbble.com/shots/4522764-Tags)
+<img src="images/pet-tags.png" width="400px" alt="Pet Tags - Max Steitle">

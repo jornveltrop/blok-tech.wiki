@@ -1,5 +1,5 @@
 ## Week 2
-In week 2 kregen we tijdens project Tech even kort de kans om elkaars werk te bekijken. Ik zat in het groepje met Asley & Tim.
+In week 2 kregen we tijdens project Tech even kort de kans om elkaars werk te bekijken. Ik zat in het groepje met Ashley & Tim.
 
 Ashley was nog niet zo ver met haar feature. Ze liep een beetje vast bij Back-end. Daardoor had ze nog niet veel om te laten zien.
 Ashley gebruikt [net zoals ik](https://github.com/jornveltrop/blok-tech/wiki/Templating_engine) Handlebars als templating engine.

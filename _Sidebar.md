@@ -2,7 +2,7 @@
 
 -   [Concept](https://github.com/jornveltrop/blok-tech/wiki/Concept)
 -   [Job Stories](https://github.com/jornveltrop/blok-tech/wiki/Job_Stories)
--   [Requirements](https://github.com/jornveltrop/blok-tech/wiki/Requirements_List)
+-   [Requirements List](https://github.com/jornveltrop/blok-tech/wiki/Requirements_List)
 -   [Interface](https://github.com/jornveltrop/blok-tech/wiki/Interface)
 -   [Design](https://github.com/jornveltrop/blok-tech/wiki/Design)
 -   [Codeplan](https://github.com/jornveltrop/blok-tech/wiki/Codeplan)

@@ -20,7 +20,7 @@ Ik heb door de extenties van Visual Studio Code gebladerd. Daar staan veel tools
 
 ## Linter
 
-Een linter is een tool om errors, bugs en omslachtige code te herkennen. Vervolgens geeft de tool een hint dat de code niet klopt en geeft je een oplossing. Ik ben 3 _linters_ gaan testen.
+Een _linter_ is een tool om errors, bugs en omslachtige code te herkennen. Vervolgens geeft de tool een hint dat de code niet klopt en geeft je een oplossing. Ik ben 3 _linters_ gaan testen.
 
 ### [Markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 
@@ -50,7 +50,7 @@ Een _formatter_ scant je code en herschrijft deze tot nettere code.
 
 ### [Prettier]()
 Prettier werkt best goed voor markdown documenten, omdat daar niet zoveel fout kan gaan, als deze wordt opgeschoond. Doordat het vooral om tekst gaat.
-Bij JavaScript raak ik het overzicht kwijt van wat er allemaal veranderd. Het voelt niet fijn om het uit handen te geven en er in een keer zoveel veranderd. 
+Bij JavaScript raak ik het overzicht kwijt van wat er allemaal verandert. Het voelt niet fijn om het uit handen te geven en er in een keer zoveel verandert. 
 
 
 ### [JS-CSS-HTML Formatter]()

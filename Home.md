@@ -12,6 +12,6 @@ Vragen? Of een goed idee? Stuur gerust een mail naar: jorn1veltrop@gmail.com of 
 
 **Auteur:** Jorn Veltrop <br>
 **Klas:** Tech 3A  <br>
-**Datum:** 5 - 2 - 2021 <br>
+**Datum:** 9 - 3 - 2021 <br>
 **Blok:** 3 Tech <br>
 **Schooljaar:** 2

@@ -14,4 +14,4 @@ De belangrijkste doelen van gebruikers in de app van _Hondenmaatje_ kunnen worde
 
 Gekozen job story: **1. _Wanneer ik_ de app voor het eerst gebruik, _wil ik_ info over mijzelf opslaan in de app, _zodat_ andere een goed beeld hebben van wie ik ben en wat ik leuk vind.**
 
-Ik ga deze job story uitwerken voor dit project. Ik ga hiervoor de functie: **profiel aanmaken** voor ontwerpen en coderen.
+Ik ga deze job story uitwerken voor dit project. Ik ga hiervoor de functie: **profiel aanmaken** ontwerpen en coderen.

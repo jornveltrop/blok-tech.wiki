@@ -2,9 +2,9 @@ Ik heb de feature **Profiel aanmaken** als eerst uitgewerkt in een wireframe, zo
 
 <div style="display: inline-block;">
     <h2> Wireframe van profiel </h2>
-    <img src="images/wireframe-profile.png" height="600" alt="Wireframe van editen profiel">
+    <img src="images/wireframe-profile.png" height="600" alt="Wireframe van profiel">
 </div>
 <div style="display: inline-block;">
-    <h2> Wireframe van editen profiel </h2>
-    <img src="images/wireframe-editProfile.png" height="600" alt="Wireframe van editen profiel">
+    <h2> Wireframe van aanmaken profiel </h2>
+    <img src="images/wireframe-editProfile.png" height="600" alt="Wireframe van aanmaken profiel">
 </div>
