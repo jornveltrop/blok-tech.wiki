@@ -28,9 +28,18 @@
 
 -   [Data Structures: Objects and Arrays](https://github.com/jornveltrop/blok-tech/wiki/Data_Structures%3A_Objects_and_Arrays)
 -   [JavaScript and the Browser](https://github.com/jornveltrop/blok-tech/wiki/JavaScript_and_the_Browser)
+-   .
+-   .
+-   .
+-   .
 
 
-###
+### A1
+
+-   [Scope](https://github.com/jornveltrop/blok-tech/wiki/Scope)
+-   [Context](https://github.com/jornveltrop/blok-tech/wiki/Context)
+-   [Hoisting](https://github.com/jornveltrop/blok-tech/wiki/Hoisting)
+-   [Closures](https://github.com/jornveltrop/blok-tech/wiki/Closures)
 
 ## Feedback
 
