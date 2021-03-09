@@ -26,7 +26,7 @@ let counter = 1;
 Hier zie je de error die ontstaat, omdat de `let` variabele eerder gebruikt wordt, dan gedefinieerd.
 
 ### Function hoisting
-Ook functions doen aan hoisting. Deze functie doet het namelijk, omdat de hoisting de functie naar boven haalt.
+Ook functions doen aan hoisting. Deze functie geeft geen error namelijk, omdat de hoisting de functie naar boven haalt.
 
 Voor creation phase:
 
