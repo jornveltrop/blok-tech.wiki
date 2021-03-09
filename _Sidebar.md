@@ -13,7 +13,7 @@
 -   [Version Control](https://github.com/jornveltrop/blok-tech/wiki/Version_Control)
 -   [Command Line](https://github.com/jornveltrop/blok-tech/wiki/Command_Line)
 -   [Text Editor](https://github.com/jornveltrop/blok-tech/wiki/Text_Editor)
--   [Text Editor Customisation](https://github.com/jornveltrop/blok-tech/wiki/Text_Editor_Customisation)
+-   [Text Editor Customization](https://github.com/jornveltrop/blok-tech/wiki/Text_Editor_Customisation)
 -   [Coding standards](https://github.com/jornveltrop/blok-tech/wiki/Coding_standards)
 -   [Deployment](https://github.com/jornveltrop/blok-tech/wiki/Deployment)
 
@@ -22,12 +22,7 @@
 -   [Templating engine](https://github.com/jornveltrop/blok-tech/wiki/Templating_engine)
 -   [Database structure](https://github.com/jornveltrop/blok-tech/wiki/Database_structure)
 
-## Client-side
-
--   [JavaScript concepts](https://github.com/jornveltrop/blok-tech/wiki/JavaScript_concepts)
--   [Component](https://github.com/jornveltrop/blok-tech/wiki/Component)
-
-## Theorie
+## Theorie (Front End)
 
 ### Eloquent JavaScript
 
@@ -37,7 +32,6 @@
 
 ###
 
-## Meta
+## Feedback
 
 -   [Feedback](https://github.com/jornveltrop/blok-tech/wiki/Feedback)
--   [Progress](https://github.com/jornveltrop/blok-tech/wiki/Progress)

@@ -1,3 +1,5 @@
+In het codeplan visualiseer ik de omzetting van design naar code:
+
 ### Breakdown schets HTML:
 <img src="images/codeplan-html.png" height="600" alt="Foto van breakdown schets van HTML">
 
