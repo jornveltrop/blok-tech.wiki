@@ -3,9 +3,6 @@ Dit houdt in dat variabelen binnen een functie bijvoorbeeld niet bereikbaar zijn
 
 Je kunt JavaScript scope op twee manieren definiëren. Global & Local.
 
-> JavaScript Scope. (z.d.). W3 Schools. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_scope.asp
-
-
 ## Local
 Een variabele die alleen **binnen** een functie bereikt kan worden noemen we local.
 
@@ -34,9 +31,6 @@ function myFunction() {
 ```
 
 Omdat we deze variabele via alle scripts en functies kunnen bereiken noemen we dit global scope.
-
-
-> JavaScript Scope. (z.d.). W3 Schools. Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_scope.asp
 
 ---
 
