@@ -28,20 +28,3 @@ De designs van **Hondenmaatje** ga ik nu omzetten in werkende code.
     </div>
 
 </div>
-
-<style>
-    .wrap {
-        display: flex; 
-        flex-wrap:wrap;
-    }
-
-    .container {
-        display: flex; 
-        flex-direction:column; 
-        padding: 1em;
-    }
-
-    .container > a {
-        display: inline-block;
-    }
-</style>
