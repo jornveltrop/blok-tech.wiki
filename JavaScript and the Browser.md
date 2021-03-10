@@ -17,7 +17,7 @@ Een TCP verbinding werkt als volgt:
 
 Een computer "luistert" naar andere computers die beginnen te "praten". Elke luisteraar heeft een nummer genaamd _port_. Elke computer kan nu via die port een verbinding maken.
 
-> Haverbeke, M. (2018b). JavaScript and the Browser. Eloquent JavaScript. https://eloquentjavascript.net/13_browser.html
+> (Haverbeke, 2018)
 
 ## The web
 De _World Wide Web_ is een set protocollen met formats zodat er web pagina's ontstaan die we kunnen bezoeken in een browser.
@@ -35,7 +35,7 @@ eloquentjavascript.net = **server**
 
 Deze URL is niets meer dan een versimpelt IP address van random getallen naar onthoudbare tekst.
 
-> Haverbeke, M. (2018b). JavaScript and the Browser. Eloquent JavaScript. https://eloquentjavascript.net/13_browser.html
+> (Haverbeke, 2018)
 
 ## HTML
 Hypertext Markup Language, ookwel HTML is het bestandstype voor web pagina's.
@@ -47,7 +47,7 @@ HTML begint met <!doctype html>, zodat de browser weet dat we met html code te m
 
 HTML is vrij vergevingsgezind. Zo hoef je niet perse closing tags te gebruiken, omdat HTML herkent waar deze ongeveer zit.
 
-> Haverbeke, M. (2018b). JavaScript and the Browser. Eloquent JavaScript. https://eloquentjavascript.net/13_browser.html
+> (Haverbeke, 2018)
 
 ## HTML and JavaScript
 Om JavaScript te gebruiken in HTML moet je de script-tag gebruiken.
@@ -60,7 +60,7 @@ Je kunt deze script-tag ook een _src_ attribute meegeven. Zo kun je een apart ja
 <script src="script/index.js"></script>
 ```
 
-> Haverbeke, M. (2018b). JavaScript and the Browser. Eloquent JavaScript. https://eloquentjavascript.net/13_browser.html
+> (Haverbeke, 2018)
 
 ## In the sandbox
 Op het internet moet je altijd op je hoede blijven. Virussen (andere dan Corona) en hackers liggen altijd op de loer. 
@@ -71,7 +71,7 @@ Deze inperkingen worden sandboxing genoemd.
 
 Het lastige is om te bepalen in hoeverre applicaties ruimte moeten krijgen, voordat dit teveel gevaar met zich mee brengt.
 
-> Haverbeke, M. (2018b). JavaScript and the Browser. Eloquent JavaScript. https://eloquentjavascript.net/13_browser.html
+> (Haverbeke, 2018)
 
 ## Compatibility and the browser wars
 
@@ -81,4 +81,4 @@ Dit werd de _Browser war_ genoemd. Deze was niet erg goed voor de toegankelijkhe
 
 Rond het jaar 2000 kwamen de vier populaire browsers: Firefox, Internet Explorer, Chrome en Safari. Door deze vier serieuze browsers met meer ervaring kwamen er steeds minder errors en werd het web steeds toegankelijker. 
 
-> Haverbeke, M. (2018b). JavaScript and the Browser. Eloquent JavaScript. https://eloquentjavascript.net/13_browser.html
+> Haverbeke, M. (2018). JavaScript and the Browser. Eloquent JavaScript. https://eloquentjavascript.net/13_browser.html

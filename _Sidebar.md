@@ -24,22 +24,23 @@
 
 ## Theorie (Front End)
 
+-   [Progressive Enhancement](https://github.com/jornveltrop/blok-tech/wiki/Progressive_Enhancement)
+
 ### Eloquent JavaScript
 
 -   [Data Structures: Objects and Arrays](https://github.com/jornveltrop/blok-tech/wiki/Data_Structures%3A_Objects_and_Arrays)
 -   [JavaScript and the Browser](https://github.com/jornveltrop/blok-tech/wiki/JavaScript_and_the_Browser)
--   .
--   .
--   .
--   .
-
+-   [The Document Object Model](https://github.com/jornveltrop/blok-tech/wiki/The_Document_Object_Model)
+-   [Handling Events](https://github.com/jornveltrop/blok-tech/wiki/Handling_Events)
+-   [HTTP and Forms](https://github.com/jornveltrop/blok-tech/wiki/HTTP_and_Forms)
+-   Higher Order Functions
 
 ### A1
 
--   [Scope](https://github.com/jornveltrop/blok-tech/wiki/Scope)
--   [Context](https://github.com/jornveltrop/blok-tech/wiki/Context)
--   [Hoisting](https://github.com/jornveltrop/blok-tech/wiki/Hoisting)
--   [Closures](https://github.com/jornveltrop/blok-tech/wiki/Closures)
+-   [Front-end: Scope](https://github.com/jornveltrop/blok-tech/wiki/Scope)
+-   [Front-end: Context](https://github.com/jornveltrop/blok-tech/wiki/Context)
+-   [Front-end: Hoisting](https://github.com/jornveltrop/blok-tech/wiki/Hoisting)
+-   [Front-end: Closures](https://github.com/jornveltrop/blok-tech/wiki/Closures)
 
 ## Feedback
 
